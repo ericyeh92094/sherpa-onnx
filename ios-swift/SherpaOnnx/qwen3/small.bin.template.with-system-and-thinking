@@ -1,0 +1,5 @@
+<|im_start|>system
+%s<|im_end|>
+<|im_start|>user
+%s<|im_end|>
+<|im_start|>assistant

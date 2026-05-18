@@ -7,4 +7,18 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="secure_bg_top">#F7FAFF</color>
+    <color name="secure_bg_bottom">#EAF1FF</color>
+    <color name="secure_primary">#1D4ED8</color>
+    <color name="secure_primary_dark">#173B8F</color>
+    <color name="secure_primary_soft">#DBEAFE</color>
+    <color name="secure_accent">#14B8A6</color>
+    <color name="secure_surface">#FFFFFFFF</color>
+    <color name="secure_surface_soft">#F8FAFC</color>
+    <color name="secure_text_primary">#0F172A</color>
+    <color name="secure_text_secondary">#475569</color>
+    <color name="secure_text_muted">#64748B</color>
+    <color name="secure_border">#D8E2F0</color>
+    <color name="secure_success">#059669</color>
+    <color name="secure_warning">#B45309</color>
 </resources>

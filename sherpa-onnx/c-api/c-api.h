@@ -73,6 +73,8 @@
 
 #include <stdint.h>
 
+#include "sherpa-onnx/qwen3-summary/qwen3-summary.h"
+
 #ifdef __cplusplus
 extern "C" {
 #endif

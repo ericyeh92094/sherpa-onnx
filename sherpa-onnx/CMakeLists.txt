@@ -1,4 +1,8 @@
 add_subdirectory(csrc)
+if(SHERPA_ONNX_ENABLE_QWEN3_SUMMARY)
+  add_subdirectory(qwen3-summary)
+endif()
+
 if(SHERPA_ONNX_ENABLE_PYTHON)
   add_subdirectory(python)
 endif()

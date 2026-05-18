@@ -30,6 +30,19 @@ android {
     kotlinOptions {
         jvmTarget = '1.8'
     }
+
+    aaptOptions {
+        noCompress 'onnx', 'ort', 'bin', 'so', 'rknn'
+    }
+
+    sourceSets {
+        main {
+            assets {
+                exclude 'qwen3/**'
+                exclude 'sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20/**'
+            }
+        }
+    }
 }
 
 dependencies {

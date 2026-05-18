@@ -1,631 +1,709 @@
 // !$*UTF8*$!
 {
-	archiveVersion = 1;
-	classes = {
-	};
-	objectVersion = 56;
-	objects = {
+    archiveVersion = 1;
+    classes = {
+    };
+    objectVersion = 70;
+    objects = {
 
 /* Begin PBXBuildFile section */
-		C93989AE2A89FE13009AB859 /* sherpa-onnx.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C984A81B29AA11C500D74C52 /* sherpa-onnx.xcframework */; };
-		C984A7E829A9EEB700D74C52 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A7E729A9EEB700D74C52 /* AppDelegate.swift */; };
-		C984A7EA29A9EEB700D74C52 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A7E929A9EEB700D74C52 /* SceneDelegate.swift */; };
-		C984A7F129A9EEB900D74C52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C984A7F029A9EEB900D74C52 /* Assets.xcassets */; };
-		C984A7F429A9EEB900D74C52 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C984A7F229A9EEB900D74C52 /* LaunchScreen.storyboard */; };
-		C984A7FF29A9EEBA00D74C52 /* SherpaOnnxTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A7FE29A9EEBA00D74C52 /* SherpaOnnxTests.swift */; };
-		C984A80929A9EEBA00D74C52 /* SherpaOnnxUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A80829A9EEBA00D74C52 /* SherpaOnnxUITests.swift */; };
-		C984A80B29A9EEBA00D74C52 /* SherpaOnnxUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A80A29A9EEBA00D74C52 /* SherpaOnnxUITestsLaunchTests.swift */; };
-		C984A81929AA119400D74C52 /* SherpaOnnx.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A81829AA119400D74C52 /* SherpaOnnx.swift */; };
-		C984A82829AA196100D74C52 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C984A82629AA196100D74C52 /* Main.storyboard */; };
-		C984A82A29AA19AC00D74C52 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A82929AA19AC00D74C52 /* Model.swift */; };
-		C984A83C29AA430B00D74C52 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A83B29AA430B00D74C52 /* ViewController.swift */; };
-		C9AC22172BB50165008B65E2 /* onnxruntime.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9AC22162BB50165008B65E2 /* onnxruntime.xcframework */; };
+        4FFE4C962FAED1F60077781E /* silero_vad.onnx in Resources */ = {isa = PBXBuildFile; fileRef = 4FFE4C942FAED1F60077781E /* silero_vad.onnx */; };
+        4FFE4C972FAED1F60077781E /* tokens 2.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4FFE4C952FAED1F60077781E /* tokens 2.txt */; };
+        4FFE4C9A2FAED5BA0077781E /* model.int8.onnx in Resources */ = {isa = PBXBuildFile; fileRef = 4FFE4C992FAED5BA0077781E /* model.int8.onnx */; };
+        5B000DEAD000000000000000 /* ActivityItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F000DEAD000000000000000 /* ActivityItem.swift */; };
+        5B001DEAD000000000000000 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F001DEAD000000000000000 /* AppSettings.swift */; };
+        5B002DEAD000000000000000 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F002DEAD000000000000000 /* Components.swift */; };
+        5B003DEAD000000000000000 /* MainDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F003DEAD000000000000000 /* MainDashboardView.swift */; };
+        5B004DEAD000000000000000 /* SecureTalkRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F004DEAD000000000000000 /* SecureTalkRootView.swift */; };
+        5B005DEAD000000000000000 /* BiDiRealtimeStubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F005DEAD000000000000000 /* BiDiRealtimeStubView.swift */; };
+        5B006DEAD000000000000000 /* SummaryStubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F006DEAD000000000000000 /* SummaryStubView.swift */; };
+        5B007DEAD000000000000000 /* RealtimeASRFeatureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F007DEAD000000000000000 /* RealtimeASRFeatureView.swift */; };
+        5B008DEAD000000000000000 /* AudioFileASRView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F008DEAD000000000000000 /* AudioFileASRView.swift */; };
+        5B009DEAD000000000000000 /* SenseVoiceStreamingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F009DEAD000000000000000 /* SenseVoiceStreamingViewModel.swift */; };
+        5B010DEAD000000000000000 /* OfflineSenseVoiceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F010DEAD000000000000000 /* OfflineSenseVoiceService.swift */; };
+        5B011DEAD000000000000000 /* TranscriptCompressor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F011DEAD000000000000000 /* TranscriptCompressor.swift */; };
+        5B012DEAD000000000000000 /* Qwen3SummaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F012DEAD000000000000000 /* Qwen3SummaryService.swift */; };
+        5B013DEAD000000000000000 /* SummaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F013DEAD000000000000000 /* SummaryViewModel.swift */; };
+        5B014DEAD000000000000000 /* DeviceCapabilityPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F014DEAD000000000000000 /* DeviceCapabilityPolicy.swift */; };
+        5B015DEAD000000000000000 /* ASRUsagePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F015DEAD000000000000000 /* ASRUsagePolicy.swift */; };
+        5B020DEAD000000000000000 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 5F020DEAD000000000000000 /* Localizable.strings */; };
+        6B000DEAD000000000000000 /* TargetLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F000DEAD000000000000000 /* TargetLanguage.swift */; };
+        6B001DEAD000000000000000 /* RealtimeTranslationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F001DEAD000000000000000 /* RealtimeTranslationView.swift */; };
+        6B002DEAD000000000000000 /* TranscriptPiPController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F002DEAD000000000000000 /* TranscriptPiPController.swift */; };
+        6B003DEAD000000000000000 /* FloatingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F003DEAD000000000000000 /* FloatingOverlayView.swift */; };
+        6B004DEAD000000000000000 /* SystemAudioReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F004DEAD000000000000000 /* SystemAudioReader.swift */; };
+        7B000DEAD000000000000000 /* SharedAudioRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F000DEAD000000000000000 /* SharedAudioRing.swift */; };
+        7B001DEAD000000000000000 /* SystemAudioConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F001DEAD000000000000000 /* SystemAudioConstants.swift */; };
+        7C1000000000000000000001 /* SecureTalkiOSBroadcast.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 7C1000000000000000000011 /* SecureTalkiOSBroadcast.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+        7C1000000000000000000003 /* SharedAudioRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F000DEAD000000000000000 /* SharedAudioRing.swift */; };
+        7C1000000000000000000004 /* SystemAudioConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F001DEAD000000000000000 /* SystemAudioConstants.swift */; };
+        C93989AE2A89FE13009AB859 /* sherpa-onnx.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C984A81B29AA11C500D74C52 /* sherpa-onnx.xcframework */; };
+        C984A7E829A9EEB700D74C52 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A7E729A9EEB700D74C52 /* AppDelegate.swift */; };
+        C984A7EA29A9EEB700D74C52 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A7E929A9EEB700D74C52 /* SceneDelegate.swift */; };
+        C984A7F129A9EEB900D74C52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C984A7F029A9EEB900D74C52 /* Assets.xcassets */; };
+        C984A7F429A9EEB900D74C52 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C984A7F229A9EEB900D74C52 /* LaunchScreen.storyboard */; };
+        C984A81929AA119400D74C52 /* SherpaOnnx.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A81829AA119400D74C52 /* SherpaOnnx.swift */; };
+        C984A82829AA196100D74C52 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C984A82629AA196100D74C52 /* Main.storyboard */; };
+        C984A82A29AA19AC00D74C52 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A82929AA19AC00D74C52 /* Model.swift */; };
+        C984A83C29AA430B00D74C52 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C984A83B29AA430B00D74C52 /* ViewController.swift */; };
+        C9AC22172BB50165008B65E2 /* onnxruntime.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9AC22162BB50165008B65E2 /* onnxruntime.xcframework */; };
+        D00100000000000000000001 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00100000000000000000002 /* Accelerate.framework */; };
+        D00100000000000000000003 /* CoreML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00100000000000000000004 /* CoreML.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		C984A7FB29A9EEBA00D74C52 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = C984A7DC29A9EEB700D74C52 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C984A7E329A9EEB700D74C52;
-			remoteInfo = SherpaOnnx;
-		};
-		C984A80529A9EEBA00D74C52 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = C984A7DC29A9EEB700D74C52 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C984A7E329A9EEB700D74C52;
-			remoteInfo = SherpaOnnx;
-		};
+        7C1000000000000000000051 /* PBXContainerItemProxy */ = {
+            isa = PBXContainerItemProxy;
+            containerPortal = C984A7DC29A9EEB700D74C52 /* Project object */;
+            proxyType = 1;
+            remoteGlobalIDString = 7C1000000000000000000041;
+            remoteInfo = SecureTalkiOSBroadcast;
+        };
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+        7C1000000000000000000031 /* Embed App Extensions */ = {
+            isa = PBXCopyFilesBuildPhase;
+            buildActionMask = 2147483647;
+            dstPath = "";
+            dstSubfolderSpec = 13;
+            files = (
+                7C1000000000000000000001 /* SecureTalkiOSBroadcast.appex in Embed App Extensions */,
+            );
+            name = "Embed App Extensions";
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		C984A7E429A9EEB700D74C52 /* SherpaOnnx.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SherpaOnnx.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		C984A7E729A9EEB700D74C52 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C984A7E929A9EEB700D74C52 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		C984A7F029A9EEB900D74C52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		C984A7F329A9EEB900D74C52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		C984A7F529A9EEB900D74C52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		C984A7FA29A9EEBA00D74C52 /* SherpaOnnxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SherpaOnnxTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		C984A7FE29A9EEBA00D74C52 /* SherpaOnnxTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SherpaOnnxTests.swift; sourceTree = "<group>"; };
-		C984A80429A9EEBA00D74C52 /* SherpaOnnxUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SherpaOnnxUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		C984A80829A9EEBA00D74C52 /* SherpaOnnxUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SherpaOnnxUITests.swift; sourceTree = "<group>"; };
-		C984A80A29A9EEBA00D74C52 /* SherpaOnnxUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SherpaOnnxUITestsLaunchTests.swift; sourceTree = "<group>"; };
-		C984A81729A9F51B00D74C52 /* SherpaOnnx-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "SherpaOnnx-Bridging-Header.h"; path = "../../../swift-api-examples/SherpaOnnx-Bridging-Header.h"; sourceTree = "<group>"; };
-		C984A81829AA119400D74C52 /* SherpaOnnx.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SherpaOnnx.swift; path = "../../../swift-api-examples/SherpaOnnx.swift"; sourceTree = "<group>"; };
-		C984A81B29AA11C500D74C52 /* sherpa-onnx.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = "sherpa-onnx.xcframework"; path = "../../build-ios/sherpa-onnx.xcframework"; sourceTree = "<group>"; };
-		C984A82729AA196100D74C52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		C984A82929AA19AC00D74C52 /* Model.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
-		C984A83B29AA430B00D74C52 /* ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		C9AC22162BB50165008B65E2 /* onnxruntime.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = onnxruntime.xcframework; path = "../../build-ios/ios-onnxruntime/1.17.1/onnxruntime.xcframework"; sourceTree = "<group>"; };
+        4FFE4C942FAED1F60077781E /* silero_vad.onnx */ = {isa = PBXFileReference; lastKnownFileType = file; path = silero_vad.onnx; sourceTree = "<group>"; };
+        4FFE4C952FAED1F60077781E /* tokens 2.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "tokens 2.txt"; sourceTree = "<group>"; };
+        4FFE4C992FAED5BA0077781E /* model.int8.onnx */ = {isa = PBXFileReference; lastKnownFileType = file; path = model.int8.onnx; sourceTree = "<group>"; };
+        5F000DEAD000000000000000 /* ActivityItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ActivityItem.swift; path = SecureTalk/Models/ActivityItem.swift; sourceTree = "<group>"; };
+        5F001DEAD000000000000000 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppSettings.swift; path = SecureTalk/Models/AppSettings.swift; sourceTree = "<group>"; };
+        5F002DEAD000000000000000 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Components.swift; path = SecureTalk/Views/Components.swift; sourceTree = "<group>"; };
+        5F003DEAD000000000000000 /* MainDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainDashboardView.swift; path = SecureTalk/Views/MainDashboardView.swift; sourceTree = "<group>"; };
+        5F004DEAD000000000000000 /* SecureTalkRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SecureTalkRootView.swift; path = SecureTalk/Views/SecureTalkRootView.swift; sourceTree = "<group>"; };
+        5F005DEAD000000000000000 /* BiDiRealtimeStubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BiDiRealtimeStubView.swift; path = SecureTalk/Views/BiDiRealtimeStubView.swift; sourceTree = "<group>"; };
+        5F006DEAD000000000000000 /* SummaryStubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SummaryStubView.swift; path = SecureTalk/Views/SummaryStubView.swift; sourceTree = "<group>"; };
+        5F007DEAD000000000000000 /* RealtimeASRFeatureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RealtimeASRFeatureView.swift; path = SecureTalk/Views/RealtimeASRFeatureView.swift; sourceTree = "<group>"; };
+        5F008DEAD000000000000000 /* AudioFileASRView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioFileASRView.swift; path = SecureTalk/Views/AudioFileASRView.swift; sourceTree = "<group>"; };
+        5F009DEAD000000000000000 /* SenseVoiceStreamingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SenseVoiceStreamingViewModel.swift; path = SecureTalk/Services/SenseVoiceStreamingViewModel.swift; sourceTree = "<group>"; };
+        5F010DEAD000000000000000 /* OfflineSenseVoiceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OfflineSenseVoiceService.swift; path = SecureTalk/Services/OfflineSenseVoiceService.swift; sourceTree = "<group>"; };
+        5F011DEAD000000000000000 /* TranscriptCompressor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TranscriptCompressor.swift; path = SecureTalk/Services/TranscriptCompressor.swift; sourceTree = "<group>"; };
+        5F012DEAD000000000000000 /* Qwen3SummaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Qwen3SummaryService.swift; path = SecureTalk/Services/Qwen3SummaryService.swift; sourceTree = "<group>"; };
+        5F013DEAD000000000000000 /* SummaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SummaryViewModel.swift; path = SecureTalk/Services/SummaryViewModel.swift; sourceTree = "<group>"; };
+        5F014DEAD000000000000000 /* DeviceCapabilityPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceCapabilityPolicy.swift; path = SecureTalk/Services/DeviceCapabilityPolicy.swift; sourceTree = "<group>"; };
+        5F015DEAD000000000000000 /* ASRUsagePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ASRUsagePolicy.swift; path = SecureTalk/Services/ASRUsagePolicy.swift; sourceTree = "<group>"; };
+        5F021DEAD000000000000000 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+        6F000DEAD000000000000000 /* TargetLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TargetLanguage.swift; path = SecureTalk/Models/TargetLanguage.swift; sourceTree = "<group>"; };
+        6F001DEAD000000000000000 /* RealtimeTranslationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RealtimeTranslationView.swift; path = SecureTalk/Views/RealtimeTranslationView.swift; sourceTree = "<group>"; };
+        6F002DEAD000000000000000 /* TranscriptPiPController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TranscriptPiPController.swift; path = SecureTalk/Services/TranscriptPiPController.swift; sourceTree = "<group>"; };
+        6F003DEAD000000000000000 /* FloatingOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FloatingOverlayView.swift; path = SecureTalk/Views/FloatingOverlayView.swift; sourceTree = "<group>"; };
+        6F004DEAD000000000000000 /* SystemAudioReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SystemAudioReader.swift; path = SecureTalk/Services/SystemAudioReader.swift; sourceTree = "<group>"; };
+        7C1000000000000000000011 /* SecureTalkiOSBroadcast.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SecureTalkiOSBroadcast.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+        7F000DEAD000000000000000 /* SharedAudioRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SharedAudioRing.swift; path = Shared/SharedAudioRing.swift; sourceTree = "<group>"; };
+        7F001DEAD000000000000000 /* SystemAudioConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SystemAudioConstants.swift; path = Shared/SystemAudioConstants.swift; sourceTree = "<group>"; };
+        C984A7E429A9EEB700D74C52 /* SherpaOnnx.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SherpaOnnx.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        C984A7E729A9EEB700D74C52 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+        C984A7E929A9EEB700D74C52 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+        C984A7F029A9EEB900D74C52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        C984A7F329A9EEB900D74C52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+        C984A7F529A9EEB900D74C52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        C984A81729A9F51B00D74C52 /* SherpaOnnx-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "SherpaOnnx-Bridging-Header.h"; path = "../../../swift-api-examples/SherpaOnnx-Bridging-Header.h"; sourceTree = "<group>"; };
+        C984A81829AA119400D74C52 /* SherpaOnnx.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SherpaOnnx.swift; path = "../../../swift-api-examples/SherpaOnnx.swift"; sourceTree = "<group>"; };
+        C984A81B29AA11C500D74C52 /* sherpa-onnx.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = "sherpa-onnx.xcframework"; path = "../../build-ios/sherpa-onnx.xcframework"; sourceTree = "<group>"; };
+        C984A82729AA196100D74C52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+        C984A82929AA19AC00D74C52 /* Model.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+        C984A83B29AA430B00D74C52 /* ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+        C9AC22162BB50165008B65E2 /* onnxruntime.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = onnxruntime.xcframework; path = "../../build-ios/ios-onnxruntime/1.17.1/onnxruntime.xcframework"; sourceTree = "<group>"; };
+        D00100000000000000000002 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+        D00100000000000000000004 /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+        7C1000000000000000000071 /* Exceptions for "SecureTalkiOSBroadcast" folder in "SecureTalkiOSBroadcast" target */ = {
+            isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+            membershipExceptions = (
+                Info.plist,
+                SecureTalkiOSBroadcast.entitlements,
+            );
+            target = 7C1000000000000000000041 /* SecureTalkiOSBroadcast */;
+        };
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+        4FD0330C2FB1933C007556BD /* SecureTalkiOSBroadcast */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (7C1000000000000000000071 /* Exceptions for "SecureTalkiOSBroadcast" folder in "SecureTalkiOSBroadcast" target */, ); explicitFileTypes = {}; explicitFolders = (); path = SecureTalkiOSBroadcast; sourceTree = "<group>"; };
+        4FDDB5D82FB0CC2800E70B5F /* qwen3 */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = qwen3; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
-		C984A7E129A9EEB700D74C52 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C9AC22172BB50165008B65E2 /* onnxruntime.xcframework in Frameworks */,
-				C93989AE2A89FE13009AB859 /* sherpa-onnx.xcframework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C984A7F729A9EEBA00D74C52 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C984A80129A9EEBA00D74C52 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+        7C1000000000000000000033 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        C984A7E129A9EEB700D74C52 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                D00100000000000000000001 /* Accelerate.framework in Frameworks */,
+                D00100000000000000000003 /* CoreML.framework in Frameworks */,
+                C9AC22172BB50165008B65E2 /* onnxruntime.xcframework in Frameworks */,
+                C93989AE2A89FE13009AB859 /* sherpa-onnx.xcframework in Frameworks */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		C984A7DB29A9EEB700D74C52 = {
-			isa = PBXGroup;
-			children = (
-				C984A7E629A9EEB700D74C52 /* SherpaOnnx */,
-				C984A7FD29A9EEBA00D74C52 /* SherpaOnnxTests */,
-				C984A80729A9EEBA00D74C52 /* SherpaOnnxUITests */,
-				C984A7E529A9EEB700D74C52 /* Products */,
-				C984A81A29AA11C500D74C52 /* Frameworks */,
-			);
-			sourceTree = "<group>";
-		};
-		C984A7E529A9EEB700D74C52 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				C984A7E429A9EEB700D74C52 /* SherpaOnnx.app */,
-				C984A7FA29A9EEBA00D74C52 /* SherpaOnnxTests.xctest */,
-				C984A80429A9EEBA00D74C52 /* SherpaOnnxUITests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		C984A7E629A9EEB700D74C52 /* SherpaOnnx */ = {
-			isa = PBXGroup;
-			children = (
-				C984A83B29AA430B00D74C52 /* ViewController.swift */,
-				C984A82929AA19AC00D74C52 /* Model.swift */,
-				C984A81829AA119400D74C52 /* SherpaOnnx.swift */,
-				C984A81729A9F51B00D74C52 /* SherpaOnnx-Bridging-Header.h */,
-				C984A7E729A9EEB700D74C52 /* AppDelegate.swift */,
-				C984A7E929A9EEB700D74C52 /* SceneDelegate.swift */,
-				C984A82629AA196100D74C52 /* Main.storyboard */,
-				C984A7F029A9EEB900D74C52 /* Assets.xcassets */,
-				C984A7F229A9EEB900D74C52 /* LaunchScreen.storyboard */,
-				C984A7F529A9EEB900D74C52 /* Info.plist */,
-			);
-			path = SherpaOnnx;
-			sourceTree = "<group>";
-		};
-		C984A7FD29A9EEBA00D74C52 /* SherpaOnnxTests */ = {
-			isa = PBXGroup;
-			children = (
-				C984A7FE29A9EEBA00D74C52 /* SherpaOnnxTests.swift */,
-			);
-			path = SherpaOnnxTests;
-			sourceTree = "<group>";
-		};
-		C984A80729A9EEBA00D74C52 /* SherpaOnnxUITests */ = {
-			isa = PBXGroup;
-			children = (
-				C984A80829A9EEBA00D74C52 /* SherpaOnnxUITests.swift */,
-				C984A80A29A9EEBA00D74C52 /* SherpaOnnxUITestsLaunchTests.swift */,
-			);
-			path = SherpaOnnxUITests;
-			sourceTree = "<group>";
-		};
-		C984A81A29AA11C500D74C52 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				C9AC22162BB50165008B65E2 /* onnxruntime.xcframework */,
-				C984A81B29AA11C500D74C52 /* sherpa-onnx.xcframework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
+        C984A7DB29A9EEB700D74C52 = {
+            isa = PBXGroup;
+            children = (
+                4FD0330C2FB1933C007556BD /* SecureTalkiOSBroadcast */,
+                4FDDB5D82FB0CC2800E70B5F /* qwen3 */,
+                4FFE4C992FAED5BA0077781E /* model.int8.onnx */,
+                4FFE4C942FAED1F60077781E /* silero_vad.onnx */,
+                4FFE4C952FAED1F60077781E /* tokens 2.txt */,
+                C984A7E629A9EEB700D74C52 /* SherpaOnnx */,
+                C984A7E529A9EEB700D74C52 /* Products */,
+                C984A81A29AA11C500D74C52 /* Frameworks */,
+            );
+            sourceTree = "<group>";
+        };
+        C984A7E529A9EEB700D74C52 /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                C984A7E429A9EEB700D74C52 /* SherpaOnnx.app */,
+                7C1000000000000000000011 /* SecureTalkiOSBroadcast.appex */,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+        C984A7E629A9EEB700D74C52 /* SherpaOnnx */ = {
+            isa = PBXGroup;
+            children = (
+                C984A83B29AA430B00D74C52 /* ViewController.swift */,
+                5F020DEAD000000000000000 /* Localizable.strings */,
+                6F000DEAD000000000000000 /* TargetLanguage.swift */,
+                6F001DEAD000000000000000 /* RealtimeTranslationView.swift */,
+                5F000DEAD000000000000000 /* ActivityItem.swift */,
+                5F001DEAD000000000000000 /* AppSettings.swift */,
+                5F002DEAD000000000000000 /* Components.swift */,
+                5F003DEAD000000000000000 /* MainDashboardView.swift */,
+                5F004DEAD000000000000000 /* SecureTalkRootView.swift */,
+                5F005DEAD000000000000000 /* BiDiRealtimeStubView.swift */,
+                5F006DEAD000000000000000 /* SummaryStubView.swift */,
+                5F007DEAD000000000000000 /* RealtimeASRFeatureView.swift */,
+                5F008DEAD000000000000000 /* AudioFileASRView.swift */,
+                5F009DEAD000000000000000 /* SenseVoiceStreamingViewModel.swift */,
+                5F010DEAD000000000000000 /* OfflineSenseVoiceService.swift */,
+                5F011DEAD000000000000000 /* TranscriptCompressor.swift */,
+                5F012DEAD000000000000000 /* Qwen3SummaryService.swift */,
+                5F013DEAD000000000000000 /* SummaryViewModel.swift */,
+                5F014DEAD000000000000000 /* DeviceCapabilityPolicy.swift */,
+                5F015DEAD000000000000000 /* ASRUsagePolicy.swift */,
+                6F002DEAD000000000000000 /* TranscriptPiPController.swift */,
+                6F003DEAD000000000000000 /* FloatingOverlayView.swift */,
+                6F004DEAD000000000000000 /* SystemAudioReader.swift */,
+                7F000DEAD000000000000000 /* SharedAudioRing.swift */,
+                7F001DEAD000000000000000 /* SystemAudioConstants.swift */,
+                C984A82929AA19AC00D74C52 /* Model.swift */,
+                C984A81829AA119400D74C52 /* SherpaOnnx.swift */,
+                C984A81729A9F51B00D74C52 /* SherpaOnnx-Bridging-Header.h */,
+                C984A7E729A9EEB700D74C52 /* AppDelegate.swift */,
+                C984A7E929A9EEB700D74C52 /* SceneDelegate.swift */,
+                C984A82629AA196100D74C52 /* Main.storyboard */,
+                C984A7F029A9EEB900D74C52 /* Assets.xcassets */,
+                C984A7F229A9EEB900D74C52 /* LaunchScreen.storyboard */,
+                C984A7F529A9EEB900D74C52 /* Info.plist */,
+            );
+            path = SherpaOnnx;
+            sourceTree = "<group>";
+        };
+        C984A81A29AA11C500D74C52 /* Frameworks */ = {
+            isa = PBXGroup;
+            children = (
+                D00100000000000000000002 /* Accelerate.framework */,
+                D00100000000000000000004 /* CoreML.framework */,
+                C9AC22162BB50165008B65E2 /* onnxruntime.xcframework */,
+                C984A81B29AA11C500D74C52 /* sherpa-onnx.xcframework */,
+            );
+            name = Frameworks;
+            sourceTree = "<group>";
+        };
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C984A7E329A9EEB700D74C52 /* SherpaOnnx */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = C984A80E29A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnx" */;
-			buildPhases = (
-				C984A7E029A9EEB700D74C52 /* Sources */,
-				C984A7E129A9EEB700D74C52 /* Frameworks */,
-				C984A7E229A9EEB700D74C52 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = SherpaOnnx;
-			productName = SherpaOnnx;
-			productReference = C984A7E429A9EEB700D74C52 /* SherpaOnnx.app */;
-			productType = "com.apple.product-type.application";
-		};
-		C984A7F929A9EEBA00D74C52 /* SherpaOnnxTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = C984A81129A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnxTests" */;
-			buildPhases = (
-				C984A7F629A9EEBA00D74C52 /* Sources */,
-				C984A7F729A9EEBA00D74C52 /* Frameworks */,
-				C984A7F829A9EEBA00D74C52 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				C984A7FC29A9EEBA00D74C52 /* PBXTargetDependency */,
-			);
-			name = SherpaOnnxTests;
-			productName = SherpaOnnxTests;
-			productReference = C984A7FA29A9EEBA00D74C52 /* SherpaOnnxTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		C984A80329A9EEBA00D74C52 /* SherpaOnnxUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = C984A81429A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnxUITests" */;
-			buildPhases = (
-				C984A80029A9EEBA00D74C52 /* Sources */,
-				C984A80129A9EEBA00D74C52 /* Frameworks */,
-				C984A80229A9EEBA00D74C52 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				C984A80629A9EEBA00D74C52 /* PBXTargetDependency */,
-			);
-			name = SherpaOnnxUITests;
-			productName = SherpaOnnxUITests;
-			productReference = C984A80429A9EEBA00D74C52 /* SherpaOnnxUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
+        7C1000000000000000000041 /* SecureTalkiOSBroadcast */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 7C1000000000000000000063 /* Build configuration list for PBXNativeTarget "SecureTalkiOSBroadcast" */;
+            buildPhases = (
+                7C1000000000000000000032 /* Sources */,
+                7C1000000000000000000033 /* Frameworks */,
+                7C1000000000000000000034 /* Resources */,
+            );
+            buildRules = (
+            );
+            dependencies = (
+            );
+            fileSystemSynchronizedGroups = (
+                4FD0330C2FB1933C007556BD /* SecureTalkiOSBroadcast */,
+            );
+            name = SecureTalkiOSBroadcast;
+            productName = SecureTalkiOSBroadcast;
+            productReference = 7C1000000000000000000011 /* SecureTalkiOSBroadcast.appex */;
+            productType = "com.apple.product-type.app-extension";
+        };
+        C984A7E329A9EEB700D74C52 /* SherpaOnnx */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = C984A80E29A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnx" */;
+            buildPhases = (
+                C984A7E029A9EEB700D74C52 /* Sources */,
+                C984A7E129A9EEB700D74C52 /* Frameworks */,
+                C984A7E229A9EEB700D74C52 /* Resources */,
+                7C1000000000000000000031 /* Embed App Extensions */,
+            );
+            buildRules = (
+            );
+            dependencies = (
+                7C1000000000000000000052 /* PBXTargetDependency */,
+            );
+            fileSystemSynchronizedGroups = (
+                4FDDB5D82FB0CC2800E70B5F /* qwen3 */,
+            );
+            name = SherpaOnnx;
+            productName = SherpaOnnx;
+            productReference = C984A7E429A9EEB700D74C52 /* SherpaOnnx.app */;
+            productType = "com.apple.product-type.application";
+        };
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		C984A7DC29A9EEB700D74C52 /* Project object */ = {
-			isa = PBXProject;
-			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1420;
-				LastUpgradeCheck = 1420;
-				TargetAttributes = {
-					C984A7E329A9EEB700D74C52 = {
-						CreatedOnToolsVersion = 14.2;
-					};
-					C984A7F929A9EEBA00D74C52 = {
-						CreatedOnToolsVersion = 14.2;
-						TestTargetID = C984A7E329A9EEB700D74C52;
-					};
-					C984A80329A9EEBA00D74C52 = {
-						CreatedOnToolsVersion = 14.2;
-						TestTargetID = C984A7E329A9EEB700D74C52;
-					};
-				};
-			};
-			buildConfigurationList = C984A7DF29A9EEB700D74C52 /* Build configuration list for PBXProject "SherpaOnnx" */;
-			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = en;
-			hasScannedForEncodings = 0;
-			knownRegions = (
-				en,
-				Base,
-			);
-			mainGroup = C984A7DB29A9EEB700D74C52;
-			productRefGroup = C984A7E529A9EEB700D74C52 /* Products */;
-			projectDirPath = "";
-			projectRoot = "";
-			targets = (
-				C984A7E329A9EEB700D74C52 /* SherpaOnnx */,
-				C984A7F929A9EEBA00D74C52 /* SherpaOnnxTests */,
-				C984A80329A9EEBA00D74C52 /* SherpaOnnxUITests */,
-			);
-		};
+        C984A7DC29A9EEB700D74C52 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 1420;
+                LastUpgradeCheck = 1420;
+                TargetAttributes = {
+                    7C1000000000000000000041 = {
+                        CreatedOnToolsVersion = 16.0;
+                    };
+                    C984A7E329A9EEB700D74C52 = {
+                        CreatedOnToolsVersion = 14.2;
+                    };
+                };
+            };
+            buildConfigurationList = C984A7DF29A9EEB700D74C52 /* Build configuration list for PBXProject "SherpaOnnx" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (
+                en,
+                ja,
+                Base,
+            );
+            mainGroup = C984A7DB29A9EEB700D74C52;
+            productRefGroup = C984A7E529A9EEB700D74C52 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                C984A7E329A9EEB700D74C52 /* SherpaOnnx */,
+                7C1000000000000000000041 /* SecureTalkiOSBroadcast */,
+            );
+        };
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		C984A7E229A9EEB700D74C52 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C984A82829AA196100D74C52 /* Main.storyboard in Resources */,
-				C984A7F429A9EEB900D74C52 /* LaunchScreen.storyboard in Resources */,
-				C984A7F129A9EEB900D74C52 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C984A7F829A9EEBA00D74C52 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C984A80229A9EEBA00D74C52 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+        7C1000000000000000000034 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        C984A7E229A9EEB700D74C52 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                C984A82829AA196100D74C52 /* Main.storyboard in Resources */,
+                4FFE4C9A2FAED5BA0077781E /* model.int8.onnx in Resources */,
+                5B020DEAD000000000000000 /* Localizable.strings in Resources */,
+                C984A7F429A9EEB900D74C52 /* LaunchScreen.storyboard in Resources */,
+                C984A7F129A9EEB900D74C52 /* Assets.xcassets in Resources */,
+                4FFE4C962FAED1F60077781E /* silero_vad.onnx in Resources */,
+                4FFE4C972FAED1F60077781E /* tokens 2.txt in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		C984A7E029A9EEB700D74C52 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C984A83C29AA430B00D74C52 /* ViewController.swift in Sources */,
-				C984A82A29AA19AC00D74C52 /* Model.swift in Sources */,
-				C984A81929AA119400D74C52 /* SherpaOnnx.swift in Sources */,
-				C984A7E829A9EEB700D74C52 /* AppDelegate.swift in Sources */,
-				C984A7EA29A9EEB700D74C52 /* SceneDelegate.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C984A7F629A9EEBA00D74C52 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C984A7FF29A9EEBA00D74C52 /* SherpaOnnxTests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C984A80029A9EEBA00D74C52 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C984A80B29A9EEBA00D74C52 /* SherpaOnnxUITestsLaunchTests.swift in Sources */,
-				C984A80929A9EEBA00D74C52 /* SherpaOnnxUITests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+        7C1000000000000000000032 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                7C1000000000000000000003 /* SharedAudioRing.swift in Sources */,
+                7C1000000000000000000004 /* SystemAudioConstants.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        C984A7E029A9EEB700D74C52 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                C984A83C29AA430B00D74C52 /* ViewController.swift in Sources */,
+                6B000DEAD000000000000000 /* TargetLanguage.swift in Sources */,
+                6B001DEAD000000000000000 /* RealtimeTranslationView.swift in Sources */,
+                5B000DEAD000000000000000 /* ActivityItem.swift in Sources */,
+                5B001DEAD000000000000000 /* AppSettings.swift in Sources */,
+                5B002DEAD000000000000000 /* Components.swift in Sources */,
+                5B003DEAD000000000000000 /* MainDashboardView.swift in Sources */,
+                5B004DEAD000000000000000 /* SecureTalkRootView.swift in Sources */,
+                5B005DEAD000000000000000 /* BiDiRealtimeStubView.swift in Sources */,
+                5B006DEAD000000000000000 /* SummaryStubView.swift in Sources */,
+                5B007DEAD000000000000000 /* RealtimeASRFeatureView.swift in Sources */,
+                5B008DEAD000000000000000 /* AudioFileASRView.swift in Sources */,
+                5B009DEAD000000000000000 /* SenseVoiceStreamingViewModel.swift in Sources */,
+                5B010DEAD000000000000000 /* OfflineSenseVoiceService.swift in Sources */,
+                5B011DEAD000000000000000 /* TranscriptCompressor.swift in Sources */,
+                5B012DEAD000000000000000 /* Qwen3SummaryService.swift in Sources */,
+                5B013DEAD000000000000000 /* SummaryViewModel.swift in Sources */,
+                5B014DEAD000000000000000 /* DeviceCapabilityPolicy.swift in Sources */,
+                5B015DEAD000000000000000 /* ASRUsagePolicy.swift in Sources */,
+                6B002DEAD000000000000000 /* TranscriptPiPController.swift in Sources */,
+                6B003DEAD000000000000000 /* FloatingOverlayView.swift in Sources */,
+                6B004DEAD000000000000000 /* SystemAudioReader.swift in Sources */,
+                7B000DEAD000000000000000 /* SharedAudioRing.swift in Sources */,
+                7B001DEAD000000000000000 /* SystemAudioConstants.swift in Sources */,
+                C984A82A29AA19AC00D74C52 /* Model.swift in Sources */,
+                C984A81929AA119400D74C52 /* SherpaOnnx.swift in Sources */,
+                C984A7E829A9EEB700D74C52 /* AppDelegate.swift in Sources */,
+                C984A7EA29A9EEB700D74C52 /* SceneDelegate.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		C984A7FC29A9EEBA00D74C52 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = C984A7E329A9EEB700D74C52 /* SherpaOnnx */;
-			targetProxy = C984A7FB29A9EEBA00D74C52 /* PBXContainerItemProxy */;
-		};
-		C984A80629A9EEBA00D74C52 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = C984A7E329A9EEB700D74C52 /* SherpaOnnx */;
-			targetProxy = C984A80529A9EEBA00D74C52 /* PBXContainerItemProxy */;
-		};
+        7C1000000000000000000052 /* PBXTargetDependency */ = {
+            isa = PBXTargetDependency;
+            target = 7C1000000000000000000041 /* SecureTalkiOSBroadcast */;
+            targetProxy = 7C1000000000000000000051 /* PBXContainerItemProxy */;
+        };
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
-		C984A7F229A9EEB900D74C52 /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				C984A7F329A9EEB900D74C52 /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-		C984A82629AA196100D74C52 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				C984A82729AA196100D74C52 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
+        C984A7F229A9EEB900D74C52 /* LaunchScreen.storyboard */ = {
+            isa = PBXVariantGroup;
+            children = (
+                C984A7F329A9EEB900D74C52 /* Base */,
+            );
+            name = LaunchScreen.storyboard;
+            sourceTree = "<group>";
+        };
+        C984A82629AA196100D74C52 /* Main.storyboard */ = {
+            isa = PBXVariantGroup;
+            children = (
+                C984A82729AA196100D74C52 /* Base */,
+            );
+            name = Main.storyboard;
+            sourceTree = "<group>";
+        };
+        5F020DEAD000000000000000 /* Localizable.strings */ = {
+            isa = PBXVariantGroup;
+            children = (
+                5F021DEAD000000000000000 /* ja */,
+            );
+            name = Localizable.strings;
+            sourceTree = "<group>";
+        };
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		C984A80C29A9EEBA00D74C52 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-			};
-			name = Debug;
-		};
-		C984A80D29A9EEBA00D74C52 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		C984A80F29A9EEBA00D74C52 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = SherpaOnnx/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				OTHER_LDFLAGS = "-lc++";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.k2-fsa.org.SherpaOnnx";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_OBJC_BRIDGING_HEADER = "${PROJECT_DIR}/../../swift-api-examples/SherpaOnnx-Bridging-Header.h";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		C984A81029A9EEBA00D74C52 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = SherpaOnnx/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				OTHER_LDFLAGS = "-lc++";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.k2-fsa.org.SherpaOnnx";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_OBJC_BRIDGING_HEADER = "${PROJECT_DIR}/../../swift-api-examples/SherpaOnnx-Bridging-Header.h";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		C984A81229A9EEBA00D74C52 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.k2-fsa.org.SherpaOnnxTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SherpaOnnx.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SherpaOnnx";
-			};
-			name = Debug;
-		};
-		C984A81329A9EEBA00D74C52 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.k2-fsa.org.SherpaOnnxTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SherpaOnnx.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SherpaOnnx";
-			};
-			name = Release;
-		};
-		C984A81529A9EEBA00D74C52 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.k2-fsa.org.SherpaOnnxUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = SherpaOnnx;
-			};
-			name = Debug;
-		};
-		C984A81629A9EEBA00D74C52 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.k2-fsa.org.SherpaOnnxUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = SherpaOnnx;
-			};
-			name = Release;
-		};
+        7C1000000000000000000061 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                APPLICATION_EXTENSION_API_ONLY = YES;
+                CODE_SIGN_ENTITLEMENTS = SecureTalkiOSBroadcast/SecureTalkiOSBroadcast.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_TEAM = 7TR36LLK7M;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = SecureTalkiOSBroadcast/Info.plist;
+                INFOPLIST_KEY_CFBundleDisplayName = SecureTalkiOSBroadcast.appex;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/Frameworks",
+                    "@executable_path/../../Frameworks",
+                );
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = "com.securetalk-ios.app.SecureTalkiOSBroadcast";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SKIP_INSTALL = YES;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        7C1000000000000000000062 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                APPLICATION_EXTENSION_API_ONLY = YES;
+                CODE_SIGN_ENTITLEMENTS = SecureTalkiOSBroadcast/SecureTalkiOSBroadcast.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_TEAM = 7TR36LLK7M;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = SecureTalkiOSBroadcast/Info.plist;
+                INFOPLIST_KEY_CFBundleDisplayName = SecureTalkiOSBroadcast.appex;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/Frameworks",
+                    "@executable_path/../../Frameworks",
+                );
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = "com.securetalk-ios.app.SecureTalkiOSBroadcast";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SKIP_INSTALL = YES;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+        C984A80C29A9EEBA00D74C52 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_TESTABILITY = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu11;
+                GCC_DYNAMIC_NO_PIC = NO;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                GCC_PREPROCESSOR_DEFINITIONS = (
+                    "DEBUG=1",
+                    "$(inherited)",
+                );
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+                MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+                MTL_FAST_MATH = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        C984A80D29A9EEBA00D74C52 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_NS_ASSERTIONS = NO;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu11;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+                MTL_ENABLE_DEBUG_INFO = NO;
+                MTL_FAST_MATH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                VALIDATE_PRODUCT = YES;
+            };
+            name = Release;
+        };
+        C984A80F29A9EEBA00D74C52 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                CODE_SIGN_ENTITLEMENTS = SherpaOnnx/SherpaOnnx.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_TEAM = 7TR36LLK7M;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = SherpaOnnx/Info.plist;
+                INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+                INFOPLIST_KEY_NSMicrophoneUsageDescription = "Need microphone access for Next-gen Kaldi to work";
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/Frameworks",
+                );
+                MARKETING_VERSION = 1.0;
+                OTHER_LDFLAGS = "-lc++";
+                PRODUCT_BUNDLE_IDENTIFIER = "com.securetalk-ios.app";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+                SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_OBJC_BRIDGING_HEADER = "${PROJECT_DIR}/../../swift-api-examples/SherpaOnnx-Bridging-Header.h";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        C984A81029A9EEBA00D74C52 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                CODE_SIGN_ENTITLEMENTS = SherpaOnnx/SherpaOnnx.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_TEAM = 7TR36LLK7M;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = SherpaOnnx/Info.plist;
+                INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+                INFOPLIST_KEY_NSMicrophoneUsageDescription = "Need microphone access for Next-gen Kaldi to work";
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/Frameworks",
+                );
+                MARKETING_VERSION = 1.0;
+                OTHER_LDFLAGS = (
+                    "-lc++",
+                    "-framework",
+                    CoreML,
+                    "-framework",
+                    Accelerate,
+                );
+                PRODUCT_BUNDLE_IDENTIFIER = "com.securetalk-ios.app";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+                SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_OBJC_BRIDGING_HEADER = "${PROJECT_DIR}/../../swift-api-examples/SherpaOnnx-Bridging-Header.h";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C984A7DF29A9EEB700D74C52 /* Build configuration list for PBXProject "SherpaOnnx" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				C984A80C29A9EEBA00D74C52 /* Debug */,
-				C984A80D29A9EEBA00D74C52 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		C984A80E29A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnx" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				C984A80F29A9EEBA00D74C52 /* Debug */,
-				C984A81029A9EEBA00D74C52 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		C984A81129A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnxTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				C984A81229A9EEBA00D74C52 /* Debug */,
-				C984A81329A9EEBA00D74C52 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		C984A81429A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnxUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				C984A81529A9EEBA00D74C52 /* Debug */,
-				C984A81629A9EEBA00D74C52 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
+        7C1000000000000000000063 /* Build configuration list for PBXNativeTarget "SecureTalkiOSBroadcast" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                7C1000000000000000000061 /* Debug */,
+                7C1000000000000000000062 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        C984A7DF29A9EEB700D74C52 /* Build configuration list for PBXProject "SherpaOnnx" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                C984A80C29A9EEBA00D74C52 /* Debug */,
+                C984A80D29A9EEBA00D74C52 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        C984A80E29A9EEBA00D74C52 /* Build configuration list for PBXNativeTarget "SherpaOnnx" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                C984A80F29A9EEBA00D74C52 /* Debug */,
+                C984A81029A9EEBA00D74C52 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
 /* End XCConfigurationList section */
-	};
-	rootObject = C984A7DC29A9EEB700D74C52 /* Project object */;
+    };
+    rootObject = C984A7DC29A9EEB700D74C52 /* Project object */;
 }

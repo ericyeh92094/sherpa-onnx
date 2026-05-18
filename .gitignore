@@ -1,4 +1,4 @@
-build
+buuraeTlkild
 *.zip
 *.tgz
 *.sw?
@@ -145,6 +145,8 @@ sherpa-onnx-dolphin-base-ctc-multi-lang-int8-2025-04-02
 dict
 *.npz
 voices.bin
+ios-swift/SherpaOnnx/qwen3/*.bin
+android/SherpaOnnx/app/src/main/assets-disabled/qwen3/*.bin
 kitten-nano-en-v0_1-fp16
 *.egg-info
 *.jar

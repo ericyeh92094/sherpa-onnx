@@ -106,6 +106,11 @@ target_link_libraries(funasr-nano-c-api sherpa-onnx-c-api)
 add_executable(qwen3-asr-c-api qwen3-asr-c-api.c)
 target_link_libraries(qwen3-asr-c-api sherpa-onnx-c-api)
 
+if(SHERPA_ONNX_ENABLE_QWEN3_SUMMARY)
+  add_executable(qwen3-summary-c-api qwen3-summary-c-api.c)
+  target_link_libraries(qwen3-summary-c-api sherpa-onnx-c-api)
+endif()
+
 add_executable(sense-voice-with-hr-c-api sense-voice-with-hr-c-api.c)
 target_link_libraries(sense-voice-with-hr-c-api sherpa-onnx-c-api)
 

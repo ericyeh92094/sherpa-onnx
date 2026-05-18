@@ -59,6 +59,7 @@ cmake \
   -DSHERPA_ONNX_ENABLE_PORTAUDIO=OFF \
   -DSHERPA_ONNX_ENABLE_JNI=OFF \
   -DSHERPA_ONNX_ENABLE_C_API=ON \
+  -DSHERPA_ONNX_ENABLE_QWEN3_SUMMARY=ON \
   -DSHERPA_ONNX_ENABLE_WEBSOCKET=OFF \
   -DDEPLOYMENT_TARGET=13.0 \
   -B build/simulator_x86_64
@@ -88,6 +89,7 @@ cmake \
   -DSHERPA_ONNX_ENABLE_PORTAUDIO=OFF \
   -DSHERPA_ONNX_ENABLE_JNI=OFF \
   -DSHERPA_ONNX_ENABLE_C_API=ON \
+  -DSHERPA_ONNX_ENABLE_QWEN3_SUMMARY=ON \
   -DSHERPA_ONNX_ENABLE_WEBSOCKET=OFF \
   -DDEPLOYMENT_TARGET=13.0 \
   -B build/simulator_arm64
@@ -119,6 +121,7 @@ cmake \
   -DSHERPA_ONNX_ENABLE_PORTAUDIO=OFF \
   -DSHERPA_ONNX_ENABLE_JNI=OFF \
   -DSHERPA_ONNX_ENABLE_C_API=ON \
+  -DSHERPA_ONNX_ENABLE_QWEN3_SUMMARY=ON \
   -DSHERPA_ONNX_ENABLE_WEBSOCKET=OFF \
   -DDEPLOYMENT_TARGET=13.0 \
   -B build/os64
@@ -131,6 +134,7 @@ echo "Generate xcframework"
 
 mkdir -p "build/simulator/lib"
 for f in libkaldi-native-fbank-core.a libkissfft-float.a libsherpa-onnx-c-api.a libsherpa-onnx-core.a \
+         libsherpa-onnx-qwen3-summary.a \
          libsherpa-onnx-fstfar.a libssentencepiece_core.a \
          libsherpa-onnx-fst.a libsherpa-onnx-kaldifst-core.a libkaldi-decoder-core.a \
          libucd.a libpiper_phonemize.a libespeak-ng.a; do
@@ -145,6 +149,7 @@ libtool -static -o build/simulator/libsherpa-onnx.a \
   build/simulator/lib/libkaldi-native-fbank-core.a \
   build/simulator/lib/libkissfft-float.a \
   build/simulator/lib/libsherpa-onnx-c-api.a \
+  build/simulator/lib/libsherpa-onnx-qwen3-summary.a \
   build/simulator/lib/libsherpa-onnx-core.a  \
   build/simulator/lib/libsherpa-onnx-fstfar.a   \
   build/simulator/lib/libsherpa-onnx-fst.a   \
@@ -159,6 +164,7 @@ libtool -static -o build/os64/libsherpa-onnx.a \
   build/os64/lib/libkaldi-native-fbank-core.a \
   build/os64/lib/libkissfft-float.a \
   build/os64/lib/libsherpa-onnx-c-api.a \
+  build/os64/lib/libsherpa-onnx-qwen3-summary.a \
   build/os64/lib/libsherpa-onnx-core.a \
   build/os64/lib/libsherpa-onnx-fstfar.a   \
   build/os64/lib/libsherpa-onnx-fst.a   \

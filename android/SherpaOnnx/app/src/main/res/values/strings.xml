@@ -1,11 +1,57 @@
 <resources>
-    <string name="app_name">ASR</string>
-    <string name="hint">Click the Start button to play speech-to-text with Next-gen Kaldi.
-        \n
-        \n\n\n
-        The source code and pre-trained models are publicly available.
-        Please see https://github.com/k2-fsa/sherpa-onnx for details.
-    </string>
+    <string name="app_name">SecureTalk ASR</string>
+    <string name="securetalk_title">SecureTalk</string>
+    <string name="securetalk_subtitle">Private on-device transcription powered by SenseVoice Small + Silero VAD.</string>
+    <string name="dashboard_title">Services</string>
+    <string name="dashboard_subtitle">Choose the same SecureTalk workflow as the iOS app.</string>
+    <string name="recent_activity_title">Recent activity</string>
+    <string name="recent_activity_hint">Local sessions stay on this device. Copy or share transcripts when you need to export.</string>
+    <string name="hint">Click Start to run offline speech-to-text with sherpa-onnx.</string>
     <string name="start">Start</string>
     <string name="stop">Stop</string>
+
+    <string name="tab_offline">音檔轉文字\nOffline ASR</string>
+    <string name="tab_realtime">即時轉文字及翻譯\nRealtime</string>
+    <string name="tab_bidi">對話翻譯模式\nBiDi</string>
+    <string name="status_initializing">Initializing SenseVoice Small + Silero VAD…</string>
+    <string name="status_ready">Models ready. Choose a mode.</string>
+    <string name="status_model_error">Model initialization failed: %1$s</string>
+    <string name="status_offline_mode">Offline ASR mode</string>
+    <string name="status_realtime_mode">Realtime transcription + translation mode</string>
+    <string name="status_bidi_mode">Bidirectional conversation mode</string>
+    <string name="status_realtime_recording">Realtime recording…</string>
+    <string name="status_bidi_recording">Bidirectional recording…</string>
+    <string name="status_offline_done">Offline transcription complete: %1$d segment(s)</string>
+
+    <string name="pick_audio">Choose WAV</string>
+    <string name="no_audio_selected">No audio selected</string>
+    <string name="offline_notice">Offline ASR accepts PCM/float WAV files, resamples them to 16 kHz, splits speech with Silero VAD, then decodes locally with SenseVoice.</string>
+    <string name="offline_hint">Choose a WAV file to run local offline ASR.</string>
+    <string name="offline_ready_hint">Ready. Tap “Start transcription”.</string>
+    <string name="offline_processing">Processing offline audio…</string>
+    <string name="offline_error">Offline transcription failed:\n%1$s</string>
+    <string name="start_transcription">Start transcription</string>
+    <string name="empty_transcript">No speech recognized.</string>
+    <string name="offline_feature_title">Offline audio transcription</string>
+    <string name="offline_feature_subtitle">Import a WAV file, segment speech locally, and produce timestamped text.</string>
+    <string name="transcript_title">Transcript</string>
+    <string name="summary_title">Summary</string>
+    <string name="summary_placeholder">Summary generation is ready for a local summarization backend. Transcript export is available now.</string>
+
+    <string name="translation">Translation</string>
+    <string name="translation_disabled">Translation is off.</string>
+    <string name="realtime_transcript_hint">Tap Start to show realtime ASR here.</string>
+    <string name="realtime_translation_hint">Finalized utterance translations appear here. Cross-language translation requires adding an Android local translation backend.</string>
+    <string name="realtime_feature_title">Realtime transcription and translation</string>
+    <string name="realtime_feature_subtitle">A live SenseVoice session with transcript and translation panes, matching the iOS realtime view.</string>
+    <string name="translation_pane_title">Translation / Summary</string>
+    <string name="bidi_panel_hint">Tap Start; Chinese/Cantonese/Korean route to one panel and English/Japanese route to the other.</string>
+    <string name="bidi_feature_title">Bidirectional conversation</string>
+    <string name="bidi_feature_subtitle">Two live language panels route recognized utterances by detected script/language.</string>
+    <string name="left_conversation_title">Left speaker group</string>
+    <string name="right_conversation_title">Right speaker group</string>
+    <string name="swap">Swap</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="copied">Copied</string>
 </resources>
